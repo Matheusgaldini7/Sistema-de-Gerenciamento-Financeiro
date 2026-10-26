@@ -12,6 +12,7 @@ public class LancamentoRepository {
     private static final String ARQUIVO = "lancamentos.csv";
     private List<Lancamento> lancamentos = new ArrayList<>();
     private int proximoId = 1;
+    private int id;
 
     public LancamentoRepository() {
         carregar();
